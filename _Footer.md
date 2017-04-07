@@ -1,1 +1,1 @@
-[https://github.com/ethereumproject/emerald-rs](Github) | [http://ethereumclassic.herokuapp.com/](Slack) | [http://www.etcdevteam.com/](Website)
+[Github](https://github.com/ethereumproject/emerald-rs) | [Slack](http://ethereumclassic.herokuapp.com/) | [ETCDEV](http://www.etcdevteam.com/)
