@@ -1,6 +1,8 @@
-# Knowledge base
+# Ongoing work
 
-A space to accumulate **development specific knowledge** only.
+TBD
+
+# Development topics
 
 ## Intellij IDEA run configurations
 
