@@ -4,6 +4,8 @@ TBD
 
 # Development topics
 
+[JSON-RPC 2.0 Specification](http://www.jsonrpc.org/specification)
+
 ## Intellij IDEA run configurations
 
 Recommended preconfigurated cargo commands:
