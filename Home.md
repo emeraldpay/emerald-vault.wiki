@@ -1,3 +1,5 @@
+Welcome to the `emerald-rs` wiki!
+
 # Ongoing work
 
 TBD
