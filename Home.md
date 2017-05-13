@@ -7,7 +7,7 @@ Welcome to the `emerald-rs` wiki!
 
 # Development topics
 
-[rust-api-guidelines](https://github.com/brson/rust-api-guidelines)
+[Rust API Guidelines](https://github.com/brson/rust-api-guidelines)
 
 [JSON-RPC 2.0 Specification](http://www.jsonrpc.org/specification)
 
