@@ -1,5 +1,10 @@
 Welcome to the `emerald-rs` wiki!
 
+# General
+
+* [Frequently asked questions](FAQ)
+* [Glossary](Glossary)
+
 # Ongoing work
 
 TBD
