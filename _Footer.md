@@ -1,1 +1,1 @@
-[Slack](http://ethereumclassic.herokuapp.com/) | [ETC Dev Team](http://www.etcdevteam.com/)
+IRC: [Slack](http://ethereumclassic.herokuapp.com/) | Website: [ETC Dev Team](http://www.etcdevteam.com/)
