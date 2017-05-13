@@ -5,10 +5,6 @@ Welcome to the `emerald-rs` wiki!
 * [Frequently asked questions](FAQ)
 * [Glossary](Glossary)
 
-# Ongoing work
-
-TBD
-
 # Development topics
 
 [rust-api-guidelines](https://github.com/brson/rust-api-guidelines)
